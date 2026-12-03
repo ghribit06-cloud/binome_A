@@ -1,4 +1,5 @@
 
+expenses = []
 
 def add_expense():
     description = input("Description : ")
@@ -40,6 +41,9 @@ def show_average():
     average = total / len(expenses)
     print(f"Average expense: {average:.2f}")
 
+        
+def show_total():
+
 def main():
     while True:
         print("\n===== SUIVI DES DEPENSES =====")
@@ -66,3 +70,5 @@ def main():
             print("Choix invalide.")
 
 
+if __name__ == "__main__":
+    main()
